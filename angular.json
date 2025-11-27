@@ -5,7 +5,8 @@
   "projects": {
     "hooks_angular": {
       "projectType": "application",
-      "schematics": {},
+      "schematics": {
+      },
       "root": "",
       "sourceRoot": "src",
       "prefix": "app",
@@ -25,6 +26,8 @@
               }
             ],
             "styles": [
+              "node_modules/primeicons/primeicons.css",
+              "src/custom-theme.scss",
               "src/styles.css"
             ]
           },
